@@ -3,28 +3,28 @@
 class Lazyaws < Formula
   desc "Keyboard-driven terminal UI for AWS"
   homepage "https://github.com/noelruault/lazyaws"
-  version "0.4.0"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/noelruault/lazyaws/releases/download/v0.4.0/lazyaws-v0.4.0-darwin-arm64.tar.gz"
-      sha256 "5a2510e9434cef6f00c01e2864b4aa1877b3ba2bd4c0542c118439e98f05e53e"
+      url "https://github.com/noelruault/lazyaws/releases/download/v0.5.0/lazyaws-v0.5.0-darwin-arm64.tar.gz"
+      sha256 "93204bc09660d4f160c8e4f08a817b1dcf065fb45eddcb251fecff2cedb2f3cf"
     end
     on_intel do
-      url "https://github.com/noelruault/lazyaws/releases/download/v0.4.0/lazyaws-v0.4.0-darwin-amd64.tar.gz"
-      sha256 "778119870d61291171178146fbff5d120ee1fa45c79abb9cca2d8a43b989b2c5"
+      url "https://github.com/noelruault/lazyaws/releases/download/v0.5.0/lazyaws-v0.5.0-darwin-amd64.tar.gz"
+      sha256 "4d7f697b2cb28575150ccc5a86802dc019c3c538864ee1ebdfeb2c7e991d627e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/noelruault/lazyaws/releases/download/v0.4.0/lazyaws-v0.4.0-linux-arm64.tar.gz"
-      sha256 "ac525294ab01d845daf2a6b48c173540f4664b275b55634cd7b7514d1773b966"
+      url "https://github.com/noelruault/lazyaws/releases/download/v0.5.0/lazyaws-v0.5.0-linux-arm64.tar.gz"
+      sha256 "9e86b45898736fa5f4d6fe35c5d0330ff2c46a7f8aee426ecc2a71d6bf4048ba"
     end
     on_intel do
-      url "https://github.com/noelruault/lazyaws/releases/download/v0.4.0/lazyaws-v0.4.0-linux-amd64.tar.gz"
-      sha256 "1cd187ff8878fb2ac32e5174e75c20f692b0e3ad3a8e907c8de40cca625dd7a1"
+      url "https://github.com/noelruault/lazyaws/releases/download/v0.5.0/lazyaws-v0.5.0-linux-amd64.tar.gz"
+      sha256 "612381fa188cb347ff9c5f08c6d42dae33b6b1861d027fc0f5cdccb6c4eff594"
     end
   end
 
@@ -41,6 +41,10 @@ class Lazyaws < Formula
       lazyaws reads your AWS profiles from ~/.aws/config. For an IAM Identity Center (SSO) setup, log in first:
 
         aws sso login --sso-session <your-session>
+
+      lazyaws starts read-only: it can look at everything and change nothing, because every
+      mutating AWS call is refused inside the client rather than merely hidden in the menus.
+      Start it as "lazyaws --allow-writes" when you want the actions.
 
       hjkl or the arrows move, Tab changes panel, Enter looks into a resource, "," and "."
       change the detail tab, and "?" lists every key the focused panel answers to.
