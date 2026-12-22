@@ -1,8 +1,8 @@
 class Taptics < Formula
   desc "Trackpad gestures, window layouts and a hyper key in one menu bar app"
   homepage "https://github.com/noelruault/taptics"
-  url "https://github.com/noelruault/taptics/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "facec633bcb04bd7a81965250889f5e46fdd96c1fe0e36168b2a8f402916b688"
+  url "https://github.com/noelruault/taptics/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "fab6f4f9fb7c4eededfa480560c34db0173914da5375ea42e07f290964078acd"
   license "MIT"
 
   depends_on macos: :sonoma
