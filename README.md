@@ -4,13 +4,16 @@ Homebrew formulae for [noelruault](https://github.com/noelruault)'s tools.
 
 ## Install
 
-```sh
-brew install noelruault/tap/lazyaws
-```
+| Tool | What it does | Install |
+|---|---|---|
+| [lazyaws](https://github.com/noelruault/lazyaws) | Keyboard-driven terminal UI for AWS: ECS, EC2, S3, EKS, ECR, Secrets Manager and VPC networking in one dashboard | `brew install noelruault/tap/lazyaws` |
+| [loopctl](https://github.com/noelruault/loopctl) | Runs a coding agent over a backlog, one task at a time, until it is done | `brew install noelruault/tap/loopctl` |
+| [pixelize](https://github.com/noelruault/pixelize) | Resizes images and reduces their colors to a palette | `brew install noelruault/tap/pixelize` |
+| [router](https://github.com/noelruault/router) | Runs a markdown checklist with Claude Code, picking a model for each item by its difficulty | `brew install noelruault/tap/router` |
 
-That is the whole install. Naming the formula in full taps this repository and trusts the formula in one step, so there is no `brew tap` and no `brew trust` to run. Later, `brew upgrade lazyaws` moves you to the next release.
+That is the whole install. Naming the formula in full taps this repository and trusts the formula in one step, so there is no `brew tap` and no `brew trust` to run. Later, `brew upgrade <tool>` moves you to the next release.
 
-[lazyaws](https://github.com/noelruault/lazyaws) is a keyboard-driven terminal UI for AWS: ECS, EC2, S3, EKS, ECR, Secrets Manager and VPC networking in one dashboard. The formula installs a prebuilt binary for macOS and Linux on both arm64 and amd64, so no Go toolchain is needed.
+lazyaws and pixelize install a prebuilt binary for macOS and Linux on both arm64 and amd64. loopctl and router are compiled on your machine: Homebrew downloads Go for that by itself.
 
 ## If you tap by hand instead
 
@@ -26,4 +29,4 @@ If some *other* untrusted tap is what Homebrew complains about, that is your mac
 
 ## About the formulae
 
-Each formula is generated from the release it describes, with hashes read out of that release's own `SHA256SUMS` rather than typed by hand; see `make brew-formula` in the tool's repository. Report issues against the tool, not the tap.
+The hashes of the prebuilt tools are the ones published with each release. The lazyaws formula is generated: see `make brew-formula` in its repository. Report issues against the tool, not the tap.
