@@ -10,10 +10,11 @@ Homebrew formulae for [noelruault](https://github.com/noelruault)'s tools.
 | [loopctl](https://github.com/noelruault/loopctl) | Runs a coding agent over a backlog, one task at a time, until it is done | `brew install noelruault/tap/loopctl` |
 | [pixelize](https://github.com/noelruault/pixelize) | Resizes images and reduces their colors to a palette | `brew install noelruault/tap/pixelize` |
 | [router](https://github.com/noelruault/router) | Runs a markdown checklist with Claude Code, picking a model for each item by its difficulty | `brew install noelruault/tap/router` |
+| [taptics](https://github.com/noelruault/taptics) | Mac menu bar app for trackpad gestures, window layouts and clicking with the keyboard | `brew install noelruault/tap/taptics` |
 
 That is the whole install. Naming the formula in full taps this repository and trusts the formula in one step, so there is no `brew tap` and no `brew trust` to run. Later, `brew upgrade <tool>` moves you to the next release.
 
-lazyaws and pixelize install a prebuilt binary for macOS and Linux on both arm64 and amd64. loopctl and router are compiled on your machine: Homebrew downloads Go for that by itself.
+lazyaws and pixelize install a prebuilt binary for macOS and Linux on both arm64 and amd64. loopctl and router are compiled on your machine: Homebrew downloads Go for that by itself. taptics is compiled too, with Apple's command line tools, and needs macOS 14 or later.
 
 ## If you tap by hand instead
 
