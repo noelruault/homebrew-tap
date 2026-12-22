@@ -1,8 +1,8 @@
 class Router < Formula
   desc "Runs a markdown checklist with Claude Code, picking a model per item"
   homepage "https://github.com/noelruault/router"
-  url "https://github.com/noelruault/router/archive/refs/tags/v0.5.0.tar.gz"
-  sha256 "c5ce6eded40a7d9b92a40dd17f1803b38144b571b622ceb038d633d5f9913ad5"
+  url "https://github.com/noelruault/router/archive/refs/tags/v0.6.0.tar.gz"
+  sha256 "f9501cd0d0288ca40e86571b60cbf2dd69441851c9ad47055046026b30b2621c"
   license all_of: ["MIT", "Apache-2.0"]
 
   depends_on "go" => :build
